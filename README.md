@@ -27,6 +27,9 @@ middle_coffee_cup — число с оценкой одной чашки кап�
 
 ## Используемые библиотеки
 pandas
+
 matplotlib
+
 seaborn
+
 phik
